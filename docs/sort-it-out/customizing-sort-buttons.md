@@ -35,5 +35,5 @@ The JSON file should then be filled in like so:
 }
 ```
 
-To remove the default sort buttons for a screen, just set `sortButtons` to an empty array (`[]`).
+To remove the default sort buttons for a screen, set `sortButtons` to an empty array (`[]`).
 

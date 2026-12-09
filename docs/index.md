@@ -3,10 +3,9 @@ project: docs
 ---
 
 JamCore is a small team of Minecraft modders working on a variety of mods for
-Fabric, Forge, Neoforge, and Quilt.
+Fabric, Neoforge, and Forge.
 
-This wiki contains information on our mods for both users and developers, where
-applicable. If you are confused about anything, please ask on Discord using the
+This wiki contains information for both users and developers. If you have any questions, you can join our Discord using the
 link in the page footer.
 
 [![Ko-fi Icon](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@2/assets/cozy/donate/kofi-singular-alt_vector.svg)](https://ko-fi.com/jamalamdev)
